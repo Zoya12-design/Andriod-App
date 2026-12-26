@@ -59,6 +59,23 @@ Install it on a connected Android device with:
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
+
+## Latest CI build
+
+The Android debug APK was successfully built by GitHub Actions on the `main` branch.
+
+- **Build status:** Successful
+- **Build workflow:** [Android CI](https://github.com/Zoya12-design/Andriod-App/actions/runs/51940792350)
+- **Download APK:** Open the successful workflow run above, scroll to **Artifacts**, and download **StudyFlow-debug-apk**. Extract the ZIP to get `app-debug.apk`.
+- **Artifact retention:** GitHub Actions artifacts are temporary and expire according to the repository's Actions retention settings. For permanent public distribution, publish the APK as a GitHub Release asset.
+
+## Screenshots
+
+Add the app's real device/emulator screenshots to `docs/screenshots/` and reference them here once committed. Suggested filenames:
+
+- `docs/screenshots/home-dashboard.png`
+- `docs/screenshots/profile-screen.png`
+
 ## Assignment submission
 
 Submit:
